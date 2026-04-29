@@ -1,0 +1,29 @@
+{
+  "config_path": "/home/hp-os/Documents/autonomous/zero-shot-perception/perception_figure8/configs/run/easy_figure8_rgb.yaml",
+  "course": "easy_figure8",
+  "filtering": {
+    "alpha": 0.35,
+    "enabled": false,
+    "max_reprojection_error_px": 8.0,
+    "max_translation_jump_m": 0.75
+  },
+  "frame_count": 60,
+  "gate_count": 6,
+  "intrinsics": [
+    [
+      342.75552161810754,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      342.75552161810754,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

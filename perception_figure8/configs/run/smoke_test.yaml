@@ -1,0 +1,14 @@
+seed: 7
+course_config: ../course/easy_figure8.yaml
+camera_config: ../camera/default.yaml
+segmentation_config: ../segmentation/orange_gate.yaml
+pnp_config: ../pnp/default.yaml
+capture:
+  fps: 15
+  max_frames: 3
+trajectory:
+  speed_mps: 0.8
+  sample_count: 3
+  laps: 1
+output:
+  root: runs/smoke_test

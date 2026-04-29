@@ -1,0 +1,9 @@
+color_space: hsv
+ranges:
+  - lower: [0, 80, 80]
+    upper: [25, 255, 255]
+morphology:
+  open_kernel_px: 3
+  close_kernel_px: 7
+connected_components:
+  min_area_px: 150

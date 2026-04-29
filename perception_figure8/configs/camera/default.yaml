@@ -1,0 +1,10 @@
+image:
+  width_px: 640
+  height_px: 480
+intrinsics:
+  # Crazyflow's bundled fpv_cam uses fovy="70"; fy is computed from this.
+  fovy_deg: 70.0
+  cx_px: 320.0
+  cy_px: 240.0
+distortion:
+  coeffs: [0.0, 0.0, 0.0, 0.0, 0.0]

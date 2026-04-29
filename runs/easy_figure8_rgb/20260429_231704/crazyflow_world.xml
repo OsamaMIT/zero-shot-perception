@@ -1,0 +1,48 @@
+<mujoco model="Perception figure8">
+  <option integrator="RK4" density="1.225" viscosity="1.8e-5" timestep="0.001"/>
+  <compiler inertiafromgeom="false" autolimits="true"/>
+  <statistic center="0 0 1.5" extent="9"/>
+  <visual>
+    <headlight diffuse="0.75 0.75 0.75" ambient="0.45 0.45 0.45" specular="0.1 0.1 0.1"/>
+    <rgba haze="0.15 0.2 0.25 0" fog="1 1 1 0"/>
+    <map fogstart="0" fogend="0"/>
+    <global azimuth="-35" elevation="-25" ellipsoidinertia="true"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.35 0.45 0.55" rgb2="0.08 0.09 0.1" width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.28 0.31 0.34" rgb2="0.18 0.2 0.22" markrgb="0.55 0.55 0.55" width="512" height="512"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="6 6" reflectance="0.08"/>
+    <material name="gate_orange" rgba="1 0.31372549 0.156862745 1" emission="0.18" specular="0.15"/>
+  </asset>
+  <worldbody>
+    <light name="main_light" pos="0 -4 7" dir="0 0 -1" diffuse="0.9 0.9 0.9" directional="true"/>
+    <light name="fill_light" pos="-4 3 5" dir="0 0 -1" diffuse="0.35 0.35 0.35" directional="true"/>
+    <geom name="floor" size="0 0 0.05" type="plane" material="groundplane"/>
+    <body name="static_gates">
+      <geom name="gate_00_top" type="box" pos="2.5 4.33012702 2.55" quat="0.353553391 0.353553391 0.612372436 0.612372436" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_00_bottom" type="box" pos="2.5 4.33012702 0.45" quat="0.353553391 0.353553391 0.612372436 0.612372436" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_00_left" type="box" pos="3.025 3.42080034 1.5" quat="0.353553391 0.353553391 0.612372436 0.612372436" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_00_right" type="box" pos="1.975 5.23945369 1.5" quat="0.353553391 0.353553391 0.612372436 0.612372436" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_01_top" type="box" pos="10 -2.79776202e-13 2.55" quat="0.707106781 0.707106781 -1.97615161e-14 -1.97615161e-14" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_01_bottom" type="box" pos="10 -2.79776202e-13 0.45" quat="0.707106781 0.707106781 -1.97615161e-14 -1.97615161e-14" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_01_left" type="box" pos="8.95 -2.21087494e-13 1.5" quat="0.707106781 0.707106781 -1.97615161e-14 -1.97615161e-14" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_01_right" type="box" pos="11.05 -3.38464911e-13 1.5" quat="0.707106781 0.707106781 -1.97615161e-14 -1.97615161e-14" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_02_top" type="box" pos="2.5 -4.33012702 2.55" quat="-0.353553391 -0.353553391 0.612372436 0.612372436" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_02_bottom" type="box" pos="2.5 -4.33012702 0.45" quat="-0.353553391 -0.353553391 0.612372436 0.612372436" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_02_left" type="box" pos="3.025 -3.42080034 1.5" quat="-0.353553391 -0.353553391 0.612372436 0.612372436" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_02_right" type="box" pos="1.975 -5.23945369 1.5" quat="-0.353553391 -0.353553391 0.612372436 0.612372436" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_03_top" type="box" pos="-2.5 4.33012702 2.55" quat="-0.353553391 -0.353553391 0.612372436 0.612372436" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_03_bottom" type="box" pos="-2.5 4.33012702 0.45" quat="-0.353553391 -0.353553391 0.612372436 0.612372436" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_03_left" type="box" pos="-1.975 5.23945369 1.5" quat="-0.353553391 -0.353553391 0.612372436 0.612372436" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_03_right" type="box" pos="-3.025 3.42080034 1.5" quat="-0.353553391 -0.353553391 0.612372436 0.612372436" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_04_top" type="box" pos="-10 3.22577001e-13 2.55" quat="0.707106781 0.707106781 -2.28231964e-14 -2.28231964e-14" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_04_bottom" type="box" pos="-10 3.22577001e-13 0.45" quat="0.707106781 0.707106781 -2.28231964e-14 -2.28231964e-14" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_04_left" type="box" pos="-11.05 3.90358436e-13 1.5" quat="0.707106781 0.707106781 -2.28231964e-14 -2.28231964e-14" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_04_right" type="box" pos="-8.95 2.54795565e-13 1.5" quat="0.707106781 0.707106781 -2.28231964e-14 -2.28231964e-14" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_05_top" type="box" pos="-2.5 -4.33012702 2.55" quat="0.353553391 0.353553391 0.612372436 0.612372436" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_05_bottom" type="box" pos="-2.5 -4.33012702 0.45" quat="0.353553391 0.353553391 0.612372436 0.612372436" size="1.35 0.3 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_05_left" type="box" pos="-1.975 -5.23945369 1.5" quat="0.353553391 0.353553391 0.612372436 0.612372436" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+      <geom name="gate_05_right" type="box" pos="-3.025 -3.42080034 1.5" quat="0.353553391 0.353553391 0.612372436 0.612372436" size="0.3 0.75 0.09" material="gate_orange" contype="0" conaffinity="0"/>
+    </body>
+  </worldbody>
+</mujoco>

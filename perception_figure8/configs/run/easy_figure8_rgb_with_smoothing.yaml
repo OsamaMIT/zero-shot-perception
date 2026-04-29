@@ -1,0 +1,19 @@
+seed: 7
+course_config: ../course/easy_figure8.yaml
+camera_config: ../camera/default.yaml
+segmentation_config: ../segmentation/orange_gate.yaml
+pnp_config: ../pnp/default.yaml
+capture:
+  fps: 15
+trajectory:
+  speed_mps: 0.8
+  sample_count: 240
+  laps: 1
+  lookahead_distance_m: 0.25
+output:
+  root: runs/easy_figure8_rgb_with_smoothing
+filtering:
+  enabled: true
+  alpha: 0.35
+  max_reprojection_error_px: 8.0
+  max_translation_jump_m: 0.75

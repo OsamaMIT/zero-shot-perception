@@ -1,0 +1,16 @@
+{
+  "by_segment_type": {
+    "curved": {
+      "detection_rate": 1.0,
+      "frame_count": 3.0,
+      "pose_success_rate": 0.0
+    }
+  },
+  "detection_rate": 1.0,
+  "frame_count": 3,
+  "longest_detection_span_frames": 0,
+  "mean_reprojection_error_px": null,
+  "mean_rotation_error_deg": null,
+  "mean_translation_error_m": null,
+  "stable_pose_rate": 0.0
+}

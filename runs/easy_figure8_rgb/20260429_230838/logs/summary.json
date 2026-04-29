@@ -1,0 +1,31 @@
+{
+  "by_segment_type": {
+    "curved": {
+      "detection_rate": 0.42857142857142855,
+      "frame_count": 91.0,
+      "pose_success_rate": 0.27472527472527475
+    },
+    "near_gate_passage": {
+      "detection_rate": 0.4,
+      "frame_count": 35.0,
+      "pose_success_rate": 0.2571428571428571
+    },
+    "post_gate_exit": {
+      "detection_rate": 0.48936170212765956,
+      "frame_count": 47.0,
+      "pose_success_rate": 0.48936170212765956
+    },
+    "straightish": {
+      "detection_rate": 0.7014925373134329,
+      "frame_count": 67.0,
+      "pose_success_rate": 0.6268656716417911
+    }
+  },
+  "detection_rate": 0.5125,
+  "frame_count": 240,
+  "longest_detection_span_frames": 41,
+  "mean_reprojection_error_px": 0.7678059635484438,
+  "mean_rotation_error_deg": 31.161632740175463,
+  "mean_translation_error_m": 2.911841847312389,
+  "stable_pose_rate": 0.4125
+}

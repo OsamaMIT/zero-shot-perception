@@ -1,0 +1,12 @@
+name: easy_figure8
+gate_count: 6
+x_radius_m: 10.0
+y_radius_m: 5.0
+altitude_m: 1.5
+gate_phase_offset_rad: 0.5235987755982988
+gate_spacing_by_arc_length: true
+gate:
+  outer_side_m: 2.7
+  inner_side_m: 1.5
+  beam_depth_m: 0.18
+  color_rgb: [255, 80, 40]

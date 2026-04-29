@@ -1,0 +1,7 @@
+method: solvePnPRansac
+ransac:
+  iterations_count: 100
+  reprojection_error_px: 8.0
+  confidence: 0.99
+reprojection:
+  max_mean_error_px: 6.0
